@@ -2,6 +2,7 @@ class Brctl < Formula
   desc "Baserail from your terminal: managed PostgreSQL and object storage"
   homepage "https://baserail.dev/docs/cli"
   version "0.1.0"
+  license "MIT"
 
   on_macos do
     on_intel do
