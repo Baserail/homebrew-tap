@@ -1,30 +1,30 @@
 class Brctl < Formula
   desc "Baserail from your terminal: managed PostgreSQL and object storage"
   homepage "https://baserail.dev/docs/cli"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/Baserail/cli/releases/download/v0.1.1/brctl_0.1.1_darwin_amd64.tar.gz"
-      sha256 "e121dccbe1d7d7fcf58c048588ebcd38070c20254d77434258673ead267df0a9"
+      url "https://github.com/Baserail/cli/releases/download/v0.1.2/brctl_0.1.2_darwin_amd64.tar.gz"
+      sha256 "5654d043ad6d7d01d55e9cd2bd98e3ddfdfb759c173bc802cff19ce0996326a7"
     end
 
     on_arm do
-      url "https://github.com/Baserail/cli/releases/download/v0.1.1/brctl_0.1.1_darwin_arm64.tar.gz"
-      sha256 "4e757141a7ddd04ce48ca155233e245649f5408efb85117c2482b1452e4285f5"
+      url "https://github.com/Baserail/cli/releases/download/v0.1.2/brctl_0.1.2_darwin_arm64.tar.gz"
+      sha256 "7533f8aef4f382ef52e032abe2eac4853ba34dcecc547aaa6de78247a75b3059"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Baserail/cli/releases/download/v0.1.1/brctl_0.1.1_linux_amd64.tar.gz"
-      sha256 "81f4f779413f0d286df575a67e6b0cf1dca47097fc3e9f5f557f3e66904c6e41"
+      url "https://github.com/Baserail/cli/releases/download/v0.1.2/brctl_0.1.2_linux_amd64.tar.gz"
+      sha256 "41b9a1a4de1ee1c8cdff43ebee9af06759faace763881fe760c24ebee15c02c1"
     end
 
     on_arm do
-      url "https://github.com/Baserail/cli/releases/download/v0.1.1/brctl_0.1.1_linux_arm64.tar.gz"
-      sha256 "207bd86f8282a59fd31746bd57145c37c9f5a43df40068dc22627791ffd3425c"
+      url "https://github.com/Baserail/cli/releases/download/v0.1.2/brctl_0.1.2_linux_arm64.tar.gz"
+      sha256 "a8fee0daf41d642870e4190072e3859eeaa9537f6fd6c97b37e0575a1d591d8d"
     end
   end
 
