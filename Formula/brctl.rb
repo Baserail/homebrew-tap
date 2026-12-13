@@ -5,12 +5,12 @@
 class Brctl < Formula
   desc "Baserail from your terminal: managed PostgreSQL and object storage"
   homepage "https://baserail.dev/docs/cli"
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Baserail/cli/releases/download/v0.3.1/brctl_0.3.1_darwin_amd64.tar.gz"
-      sha256 "e33b64a747204d8ba2ad0db53f33152e039c38e12410ef5f19980800eb075a08"
+      url "https://github.com/Baserail/cli/releases/download/v0.3.2/brctl_0.3.2_darwin_amd64.tar.gz"
+      sha256 "41f102ce9a70a5d0de4be8b7f37130ce64cce11a51598e459991c1c6ec2891e1"
 
       define_method(:install) do
         bin.install "brctl"
@@ -18,8 +18,8 @@ class Brctl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Baserail/cli/releases/download/v0.3.1/brctl_0.3.1_darwin_arm64.tar.gz"
-      sha256 "eaa71501e92a76de1913821e041dcc54bfef8e28509fdcbccf8693814babe033"
+      url "https://github.com/Baserail/cli/releases/download/v0.3.2/brctl_0.3.2_darwin_arm64.tar.gz"
+      sha256 "0f5b1a9201c704db133868797ef79663e3edb14628e657265aa13b3f69a61b56"
 
       define_method(:install) do
         bin.install "brctl"
@@ -30,16 +30,16 @@ class Brctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Baserail/cli/releases/download/v0.3.1/brctl_0.3.1_linux_amd64.tar.gz"
-      sha256 "4931dd60f56d68e4cb2ac332a061543135430bb43adc61f23010cd28a453c3e7"
+      url "https://github.com/Baserail/cli/releases/download/v0.3.2/brctl_0.3.2_linux_amd64.tar.gz"
+      sha256 "9bf8513821ae2f1b768a1fac3770600348605faef9b1620490af5b8d809c0d08"
       define_method(:install) do
         bin.install "brctl"
         generate_completions_from_executable(bin/"brctl", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Baserail/cli/releases/download/v0.3.1/brctl_0.3.1_linux_arm64.tar.gz"
-      sha256 "fed99082d0c73745a56238a10a30514570c77a59d4296bfa31cb6cd178a3ee62"
+      url "https://github.com/Baserail/cli/releases/download/v0.3.2/brctl_0.3.2_linux_arm64.tar.gz"
+      sha256 "eec72e98ba9791b6ed8b6ade689d02cd30404dd3a6a457f4a0134177d093e81c"
       define_method(:install) do
         bin.install "brctl"
         generate_completions_from_executable(bin/"brctl", "completion")
